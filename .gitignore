@@ -1,0 +1,23 @@
+.DS_Store
+
+# Real career data — a fork of this template should never accidentally
+# commit the user's real applications, resumes, voice samples, or facts.
+# Only the scaffolding (READMEs, .gitkeep, _template/) stays tracked.
+
+experience/experience_bank.md
+
+resumes/*
+!resumes/.gitkeep
+!resumes/README.md
+
+voice-samples/*
+!voice-samples/.gitkeep
+!voice-samples/README.md
+
+applications/*
+!applications/.gitkeep
+!applications/_template/
+
+archive/*
+!archive/.gitkeep
+!archive/README.md
